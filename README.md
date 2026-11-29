@@ -111,19 +111,19 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
 | [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | yesterday |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 99 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 398 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 2 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 100 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 399 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ▲ 1144
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 854
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ▲ 779
-- [Group chat where your AI talks behind your back](https://construct22.com/) · ▲ 727
-- [The New York Times warns photographers not to update Photoshop over AI features](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features) · ▲ 687
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 979
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 560
+- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) · ▲ 543
+- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · ▲ 318
+- [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI) · ▲ 142
 
-<sub>Auto-updated by GitHub Actions · last refresh Nov 28, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Nov 29, 2026</sub>
 <!--LIVE:END-->
 
 ---
