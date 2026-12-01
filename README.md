@@ -110,20 +110,20 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 2 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 100 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 399 days ago |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 4 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 101 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 401 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 979
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 560
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) · ▲ 543
-- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · ▲ 318
-- [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI) · ▲ 142
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ▲ 1044
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 663
+- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) · ▲ 537
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · ▲ 521
+- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) · ▲ 497
 
-<sub>Auto-updated by GitHub Actions · last refresh Nov 29, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 01, 2026</sub>
 <!--LIVE:END-->
 
 ---
