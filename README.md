@@ -110,20 +110,20 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 4 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 101 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 401 days ago |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | 3 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 5 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 102 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 402 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ▲ 1044
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 663
-- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) · ▲ 537
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · ▲ 521
-- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) · ▲ 497
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ▲ 806
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · ▲ 593
+- [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405) · ▲ 558
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) · ▲ 549
+- [I built an LLM where Gemini 4 wrote the initial weights as code](https://weights-as-code.pages.dev/) · ▲ 530
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 01, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 02, 2026</sub>
 <!--LIVE:END-->
 
 ---
