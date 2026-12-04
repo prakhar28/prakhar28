@@ -110,20 +110,20 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 6 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 104 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 403 days ago |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 7 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 105 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 404 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ▲ 959
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ▲ 818
-- [Anatomy of an AI Kill Chain](https://ai-killchain.airwars.org) · ▲ 460
-- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) · ▲ 459
-- [The bitter lesson ate your AI factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) · ▲ 402
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ▲ 992
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ▲ 874
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) · ▲ 827
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ▲ 642
+- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) · ▲ 540
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 03, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 04, 2026</sub>
 <!--LIVE:END-->
 
 ---
