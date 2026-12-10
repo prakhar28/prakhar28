@@ -111,19 +111,19 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
 | [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 11 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 109 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 409 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 13 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 110 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 410 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 706
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ▲ 633
-- [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) · ▲ 542
-- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) · ▲ 477
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · ▲ 288
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ▲ 1086
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · ▲ 764
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 712
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · ▲ 614
+- [Local LLM development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) · ▲ 499
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 09, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 10, 2026</sub>
 <!--LIVE:END-->
 
 ---
