@@ -111,19 +111,19 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
 | [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 14 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 111 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 411 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 15 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 112 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 412 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ▲ 1107
-- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ▲ 510
-- [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) · ▲ 500
-- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) · ▲ 454
-- [DeepSeek weighs $250B IPO valuation, filing by early February, sources say](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/) · ▲ 341
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ▲ 1953
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ▲ 1365
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ▲ 1114
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ▲ 950
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ▲ 944
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 11, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 12, 2026</sub>
 <!--LIVE:END-->
 
 ---
