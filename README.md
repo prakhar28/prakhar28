@@ -111,19 +111,19 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
 | [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 15 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 112 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 412 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 16 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 113 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 413 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ▲ 1953
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ▲ 1365
-- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ▲ 1114
-- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ▲ 950
-- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ▲ 944
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ▲ 1721
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ▲ 1149
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ▲ 991
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · ▲ 715
+- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) · ▲ 515
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 12, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 13, 2026</sub>
 <!--LIVE:END-->
 
 ---
