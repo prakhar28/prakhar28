@@ -110,20 +110,20 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 20 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 118 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 417 days ago |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 21 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 119 days ago |
+| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 418 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [I don't want your Claude output](https://news.ycombinator.com/item?id=50927814) · ▲ 1757
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · ▲ 735
-- [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · ▲ 616
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 602
-- [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) · ▲ 585
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1627
+- [Claude Conjectures](https://www.anthropic.com/conjectures) · ▲ 661
+- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 626
+- [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) · ▲ 451
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 417
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 17, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 18, 2026</sub>
 <!--LIVE:END-->
 
 ---
