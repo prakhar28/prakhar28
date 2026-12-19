@@ -109,21 +109,21 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
+| [statusquo](https://github.com/prakhar28/statusquo) | The real status, quoted with sources. An AI agent that turns engineering meetings into tickets and answers "what's the status?" with permission-aware, cross-checked evidence from transcripts, Jira, GitHub and Slack. | — | today |
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 21 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 119 days ago |
-| [dev_api](https://github.com/prakhar28/dev_api) | Basic java spring boot | — | 418 days ago |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 22 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 120 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1627
-- [Claude Conjectures](https://www.anthropic.com/conjectures) · ▲ 661
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 626
-- [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) · ▲ 451
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 417
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1673
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ▲ 1257
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ▲ 1012
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 799
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · ▲ 785
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 18, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 19, 2026</sub>
 <!--LIVE:END-->
 
 ---
