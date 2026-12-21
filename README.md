@@ -110,20 +110,20 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
 | [statusquo](https://github.com/prakhar28/statusquo) | The real status, quoted with sources. An AI agent that turns engineering meetings into tickets and answers "what's the status?" with permission-aware, cross-checked evidence from transcripts, Jira, GitHub and Slack. | PLpgSQL | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 23 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 121 days ago |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 24 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 122 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ▲ 2801
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ▲ 2056
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1689
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ▲ 1172
-- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) · ▲ 944
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ▲ 2147
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ▲ 1688
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ▲ 1625
+- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) · ▲ 852
+- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) · ▲ 843
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 20, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 21, 2026</sub>
 <!--LIVE:END-->
 
 ---
