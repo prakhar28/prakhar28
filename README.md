@@ -110,20 +110,20 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
 | [statusquo](https://github.com/prakhar28/statusquo) | The real status, quoted with sources. An AI agent that turns engineering meetings into tickets and answers "what's the status?" with permission-aware, cross-checked evidence from transcripts, Jira, GitHub and Slack. | PLpgSQL | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 24 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 122 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 25 days ago |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 123 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ▲ 2147
-- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ▲ 1688
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ▲ 1625
-- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) · ▲ 852
-- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) · ▲ 843
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1624
+- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) · ▲ 1236
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) · ▲ 1212
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · ▲ 1170
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1140
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 21, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 22, 2026</sub>
 <!--LIVE:END-->
 
 ---
