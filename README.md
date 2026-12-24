@@ -182,12 +182,8 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=prakhar28&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=A78BFA" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=prakhar28&show_icons=true&count_private=true&include_all_commits=true&theme=default&hide_border=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhar28&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=A78BFA" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhar28&layout=compact&theme=default&hide_border=true&langs_count=8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhar28&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=css,html&title_color=A78BFA" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhar28&layout=compact&theme=default&hide_border=true&langs_count=8&hide=css,html" />
   </picture>
 </p>
 
@@ -198,11 +194,7 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
   </picture>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=prakhar28&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=A78BFA&point=FFFFFF" />
-</p>
-
-<p align="center"><i>Most of my day-to-day work lives in private client repos, so the graph only shows part of it.</i></p>
+<p align="center"><i>Most of my day-to-day work lives in private client repos, so my public activity only shows part of it.</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:A78BFA&height=100&section=footer" />
