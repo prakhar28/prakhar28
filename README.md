@@ -43,6 +43,42 @@ location:  New York / New Jersey · open to remote, NYC and the Bay Area
 
 ---
 
+### 🔭 Currently building
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 📡 [StatusQuo](https://github.com/prakhar28/statusquo)
+An AI agent that turns engineering meetings into tickets and answers **"what's the status?"** with quoted sources.
+
+- 🔐 **Checks permissions first**, enforced again by Postgres row-level security
+- 🔎 Cross-checks transcripts, Jira, GitHub and Slack, and **flags contradictions**
+- 📝 Drafts tickets from meetings for a person to approve or reject
+- ✅ Evals on a synthetic 20-person company with a known answer key
+
+`Python` `FastAPI` `LangGraph` `Gemini` `Postgres + pgvector` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+#### 🏘️ AI Village
+A team of **4 AI agents** that finds new AI content worth sharing and helps me turn it into Instagram posts.
+
+- 🔬 **Research** agent finds what's new in AI
+- ✍️ **Writing** agent drafts the post
+- ✂️ **Editing** agent refines it
+- 🎨 **Image generation** agent makes the visuals
+- ⏰ A **scheduler** runs all of it automatically
+
+*Personal project in progress, code not public yet*
+
+</td>
+</tr>
+</table>
+
+---
+
 ### 🚀 Featured AI projects
 
 <table>
@@ -88,15 +124,6 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 | [CodeSmellDetector](https://github.com/prakhar28/CodeSmellDetector) | Static analysis that flags code smells in Python files | Python · AST |
 | [CustomCarousal](https://github.com/prakhar28/CustomCarousal) | Reusable custom carousel component | JavaScript · React Native |
 | [dev_api](https://github.com/prakhar28/dev_api) | REST API service | Java · Spring Boot |
-
-</details>
-
-<details>
-<summary><b>🔭 What I'm building next</b></summary>
-<br/>
-
-- **Byte**: a "useful scrolling" app that serves bite-sized AI/tech news cards instead of a social feed
-- **Trip Agent v2**: LLM-as-judge evals, an MCP server for the trip tools, OpenTelemetry traces, and a Claude vs Gemini eval comparison
 
 </details>
 
@@ -173,17 +200,6 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=prakhar28&theme=tokyo-night&hide_border=true&area=true&color=A78BFA&line=A78BFA&point=FFFFFF" />
-</p>
-
----
-
-### 🐍 Watch the snake eat my contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prakhar28/prakhar28/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/prakhar28/prakhar28/output/github-snake.svg" />
-  </picture>
 </p>
 
 <p align="center"><i>Most of my day-to-day work lives in private client repos, so the graph only shows part of it.</i></p>
