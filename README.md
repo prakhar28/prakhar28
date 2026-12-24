@@ -62,7 +62,7 @@ An AI agent that turns engineering meetings into tickets and answers **"what's t
 </td>
 <td width="50%" valign="top">
 
-#### 🏘️ AI Village
+#### 🏘️ [AI Village](https://github.com/prakhar28/AiVillage)
 A team of **4 AI agents** that finds new AI content worth sharing and helps me turn it into Instagram posts.
 
 - 🔬 **Research** agent finds what's new in AI
