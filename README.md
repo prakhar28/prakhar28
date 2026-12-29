@@ -93,8 +93,8 @@ An autonomous pipeline that scans 150 top stories, ranks them and publishes an A
 <!--LIVE:START-->
 | Project | What it is | Last updated |
 |---|---|---|
+| [statusquo](https://github.com/prakhar28/statusquo) | Permission-aware AI agent that cross-checks meetings, Jira, GitHub and Slack to report verified status and draft tickets | Dec 29, 2026 |
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Autonomous pipeline that scans, classifies and ranks 150 top stories and publishes a curated AI briefing every day | Dec 29, 2026 |
-| [statusquo](https://github.com/prakhar28/statusquo) | Permission-aware AI agent that cross-checks meetings, Jira, GitHub and Slack to report verified status and draft tickets | Dec 28, 2026 |
 | [AiVillage](https://github.com/prakhar28/AiVillage) | Local-first 5-agent job application system with atomic folder state, Gemini-to-Ollama failover, and a 16-bit RPG Mission Control UI | Dec 25, 2026 |
 | [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Autonomous planning agent on a scalable worker architecture with replayable SSE streaming, cost controls and CI-gated evals | Nov 27, 2026 |
 
