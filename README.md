@@ -1,201 +1,84 @@
-<h1 align="center">Hey, I'm Prakhar 👋</h1>
+# Prakhar Jain
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=AI+Engineer+%C2%B7+Senior+Full-Stack+Engineer;I+build+LLM+agents+that+ship+to+production;Guardrails+%E2%80%A2+Evals+%E2%80%A2+Streaming+%E2%80%A2+Cost+control;React+%2F+React+Native+%E2%86%94+Python+%2F+FastAPI;7%2B+years+turning+ideas+into+products" alt="Typing SVG" />
-  </a>
-</p>
+**Agentic AI Engineer | Forward Deployed Engineer | Software Engineer**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/prakhar28/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/prakhar28/ai-trip-planner"><img src="https://img.shields.io/badge/Flagship-Trip_Agent-A78BFA?style=for-the-badge&logo=githubcopilot&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Open_to_work-AI_and_Full--Stack-22C55E?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=prakhar28&style=for-the-badge&color=A78BFA&label=PROFILE+VIEWS" />
-</p>
+I build AI agents that people can trust with real work, and I take them from a vague problem to a system in daily use. I have about 7 years of experience shipping production software in healthcare, education and e-commerce.
 
----
+New York / New Jersey. Open to remote, on-site and relocation within the US. [LinkedIn](https://www.linkedin.com/in/prakhar28/)
 
-### 🧠 About me
+## What I do
 
-I'm an **AI Engineer and Senior Full-Stack Engineer** with ~7 years of shipping products end to end, from mobile and web frontends to the backends and LLM pipelines behind them.
+- **Agentic AI:** tool-calling agents and multi-step workflows with permission checks, validated outputs, cost limits, and evals that run before a change ships.
+- **Forward deployed engineering:** working directly with users, product and design to find the real problem, connect to the systems they already use, and own the result through launch.
+- **Software engineering:** APIs, queues, workers, data models and CI in Python, TypeScript and Java.
 
-I care about the unglamorous parts that make AI products trustworthy: **deterministic guardrails around probabilistic models, eval suites that gate every change, streaming UX, and knowing what each request costs.**
+## Selected projects
 
-```yaml
-role:      AI Engineer · Senior Full-Stack Engineer
-focus:     LLM agents, multi-stage AI pipelines, evals, full-stack product engineering
-frontend:  React, React Native, TypeScript
-backend:   Python (FastAPI), Java (Spring Boot), Postgres, Redis
-ai:        Gemini, tool calling, structured outputs (Pydantic), golden-set evals
-education: M.S. Computer Science (Seattle University) · M.S. Information Technology (Trine University)
-location:  New York / New Jersey · open to remote, NYC and the Bay Area
-```
+### [StatusQuo](https://github.com/prakhar28/statusquo)
 
----
+An agent that answers "what's the status?" for engineering teams, with a quoted source for each claim. It cross-checks meeting transcripts, Jira, GitHub and Slack, flags contradictions, and drafts tickets from meetings for a person to approve.
 
-### 🛠️ What I build
+- Access is checked before any evidence is read, and enforced again with Postgres row-level security. In evals, all 17 out-of-access questions were refused with no database queries.
+- Ticket drafting found 48 to 50 of 50 expected tickets across three Gemini runs.
+- Tested against messages written to steer its answers. The code works out the verdict separately and warns when the model disagrees.
 
-| 🤖 AI agents & pipelines | 🌐 Full-stack products | 📱 Mobile |
-|---|---|---|
-| Tool-calling agents with turn, token and time budgets | FastAPI and Spring Boot services backed by Postgres and Redis | 7 years of React Native apps in production |
-| Validated, schema-checked outputs; the model never does the math | Queues, workers and SSE streaming for long-running jobs | Smooth, offline-tolerant UX |
-| Golden-set evals with CI pass-rate gates | Dockerized setups with CI | Reusable component libraries |
+Results are measured on a synthetic 20-person company with a known answer key.
 
----
+`Python` `LangGraph` `FastAPI` `Gemini` `Postgres` `pgvector` `Docker`
 
-### 🔭 Currently building
+### [Trip Agent](https://github.com/prakhar28/ai-trip-planner)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A trip-planning agent built around the engineering that long-running agents need.
 
-#### 📡 [StatusQuo](https://github.com/prakhar28/statusquo)
-An AI agent that turns engineering meetings into tickets and answers **"what's the status?"** with quoted sources.
+- Runs go through a Redis queue to workers that scale horizontally, with live progress that replays after a reconnect.
+- Turn, token and time limits on every run, plus token and dollar cost tracking.
+- The itinerary must pass schema and budget checks before the user sees it, and budget totals are calculated in code.
+- An eval suite with a pass-rate gate covers tight budgets, vague requests and prompt injection.
 
-- 🔐 **Checks permissions first**, enforced again by Postgres row-level security
-- 🔎 Cross-checks transcripts, Jira, GitHub and Slack, and **flags contradictions**
-- 📝 Drafts tickets from meetings for a person to approve or reject
-- ✅ Evals on a synthetic 20-person company with a known answer key
+`Python` `FastAPI` `Gemini` `Redis` `Postgres` `Docker`
 
-`Python` `FastAPI` `LangGraph` `Gemini` `Postgres + pgvector` `Docker`
+### [Cart Win-Back Agent](https://github.com/prakhar28/ai-cart-tracker)
 
-</td>
-<td width="50%" valign="top">
+A proof of concept for sports ticketing that turns abandoned carts into personalized offers. Fixed rules decide which carts qualify, the model picks an offer, code enforces the discount limits, and a marketer reviews each offer before anyone is contacted.
 
-#### 🏘️ [AI Village](https://github.com/prakhar28/AiVillage)
-A team of **4 AI agents** that finds new AI content worth sharing and helps me turn it into Instagram posts.
+`Python` `Gemini` `SQLite`
 
-- 🔬 **Research** agent finds what's new in AI
-- ✍️ **Writing** agent drafts the post
-- ✂️ **Editing** agent refines it
-- 🎨 **Image generation** agent makes the visuals
-- ⏰ A **scheduler** runs all of it automatically
+### In progress: AI Village
 
-*Personal project in progress, code not public yet*
+A local-first team of agents with file-based state, Gemini with failover to a local model, a daily spending cap, and human approval before anything is submitted.
 
-</td>
-</tr>
-</table>
+`Python` `FastAPI` `Gemini` `Ollama`
 
----
+## Selected professional work
 
-### 🚀 Featured AI projects
+**Equip Health**, a healthcare platform serving more than 15,000 patients
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Built an AI assistant for therapists that answered clinical questions from internal guidelines and published research. It cited its sources, declined out-of-scope questions, and streamed its answers.
+- Owned development of a pre-session survey flow through launch. Survey completion rose 35%.
+- Owned the high-level and low-level design of Meal Log, which reached about 20,000 photo uploads a week.
 
-#### ✈️ [Trip Agent](https://github.com/prakhar28/ai-trip-planner)
-A production-style agent that plans trips that **actually fit a budget**.
+## Technical skills
 
-- ⚙️ FastAPI → Redis queue → horizontally scaling **arq workers**
-- 📡 Live progress over **SSE + Redis Streams**, replayable on reconnect
-- 🛡️ Turn, token and time budgets; **Pydantic-validated** final output
-- 💰 Per-run token and USD **cost tracking**
-- ✅ Golden-set **eval suite with a CI pass-rate gate**
+| Area | Tools |
+|---|---|
+| Agents and LLMs | LangGraph, LangChain, Gemini, Vertex AI, AWS Bedrock, MCP, RAG, tool calling, structured outputs, evals |
+| Backend | Python, FastAPI, TypeScript, Node.js, Java, Spring Boot, GraphQL |
+| Data | Postgres, pgvector, Redis, MongoDB, Kafka |
+| Infrastructure | AWS, Google Cloud, Docker, Terraform, GitHub Actions, CircleCI, Datadog |
 
-`Python` `FastAPI` `Gemini` `Redis` `Postgres` `React` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎟️ [Cart Win-Back Agent](https://github.com/prakhar28/ai-cart-tracker)
-A multi-stage AI pipeline that turns abandoned ticket carts into personalized win-back offers, with **a marketer review step before any fan is contacted.**
-
-- 🚦 **Deterministic triage** before any LLM call
-- 🧠 LLM offer strategy where judgment is actually needed
-- 🧮 **Guardrails recompute every discount cap** in code
-- ✍️ Email and SMS copy generated only after approval
-- ✅ Golden-set evals for each fan archetype
-
-`Python` `Gemini` `SQLite` `React`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>🧩 More projects (click to expand)</b></summary>
-<br/>
-
-| Project | What it is | Stack |
-|---|---|---|
-| [ChatApp](https://github.com/prakhar28/ChatApp) | Group chat app with an Expo UI | TypeScript · React Native · Expo |
-| [CodeSmellDetector](https://github.com/prakhar28/CodeSmellDetector) | Static analysis that flags code smells in Python files | Python · AST |
-| [CustomCarousal](https://github.com/prakhar28/CustomCarousal) | Reusable custom carousel component | JavaScript · React Native |
-| [dev_api](https://github.com/prakhar28/dev_api) | REST API service | Java · Spring Boot |
-
-</details>
-
----
-
-### ⚡ Live feed
+## Recent activity
 
 <!--LIVE:START-->
-**🛠️ Recently shipped**
+| Project | What it is | Last updated |
+|---|---|---|
+| [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Scheduled pipeline that collects AI and tech news | Dec 29, 2026 |
+| [statusquo](https://github.com/prakhar28/statusquo) | Status agent with permission checks and quoted sources | Dec 28, 2026 |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Trip-planning agent with queued workers and gated evals | Nov 27, 2026 |
+| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) | Offer pipeline with guardrails and human review | Aug 21, 2026 |
 
-| Repo | What it is | Lang | Last push |
-|---|---|---|---|
-| [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [statusquo](https://github.com/prakhar28/statusquo) | The real status, quoted with sources. An AI agent that turns engineering meetings into tickets and answers "what's the status?" with permission-aware, cross-checked evidence from transcripts, Jira, GitHub and Slack. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
-| [AiVillage](https://github.com/prakhar28/AiVillage) | Local-first 16-bit Roman RPG multi-agent content pipeline | Python | 3 days ago |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 31 days ago |
-
-**🤖 What I'm reading today** (top AI stories on Hacker News)
-
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ▲ 2881
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ▲ 1794
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 1201
-- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) · ▲ 613
-- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) · ▲ 591
-
-<sub>Auto-updated by GitHub Actions · last refresh Dec 29, 2026</sub>
+<sub>Updated automatically on Dec 29, 2026</sub>
 <!--LIVE:END-->
 
----
+## Education
 
-### 🧰 Tech stack
-
-<p align="center">
-  <b>AI & Backend</b><br/><br/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tool_Calling-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Evals-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Streaming-SSE-111827?style=flat-square" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring,nodejs,postgres,redis,sqlite&perline=8" />
-</p>
-<p align="center">
-  <b>Frontend & Mobile</b><br/>
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nextjs,redux,tailwind,vite,html,css&perline=9" />
-</p>
-<p align="center">
-  <b>Infra & Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,firebase,androidstudio,xcode,figma,vscode&perline=8" />
-</p>
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhar28&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&hide=css,html&title_color=A78BFA" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prakhar28&layout=compact&theme=default&hide_border=true&langs_count=8&hide=css,html" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=prakhar28&theme=tokyonight&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" />
-    <img src="https://streak-stats.demolab.com?user=prakhar28&hide_border=true" />
-  </picture>
-</p>
-
-<p align="center"><i>Most of my day-to-day work lives in private client repos, so my public activity only shows part of it.</i></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:A78BFA&height=100&section=footer" />
-</p>
+M.S. in Computer Science, Seattle University
