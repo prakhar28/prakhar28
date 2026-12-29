@@ -136,21 +136,21 @@ A multi-stage AI pipeline that turns abandoned ticket carts into personalized wi
 
 | Repo | What it is | Lang | Last push |
 |---|---|---|---|
-| [statusquo](https://github.com/prakhar28/statusquo) | The real status, quoted with sources. An AI agent that turns engineering meetings into tickets and answers "what's the status?" with permission-aware, cross-checked evidence from transcripts, Jira, GitHub and Slack. | Python | today |
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Automated daily digest of top AI/LLM and tech stories from Hacker News. Python + GitHub Actions. | Python | today |
-| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | today |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 30 days ago |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) |  | Python | 128 days ago |
+| [statusquo](https://github.com/prakhar28/statusquo) | The real status, quoted with sources. An AI agent that turns engineering meetings into tickets and answers "what's the status?" with permission-aware, cross-checked evidence from transcripts, Jira, GitHub and Slack. | Python | today |
+| [LeetCode](https://github.com/prakhar28/LeetCode) | LeetCode solves | Python | yesterday |
+| [AiVillage](https://github.com/prakhar28/AiVillage) | Local-first 16-bit Roman RPG multi-agent content pipeline | Python | 3 days ago |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Production-style AI trip-planning agent: queued workers, SSE streaming, guardrails, cost tracking and a CI-gated eval suite. FastAPI + Gemini + Redis + React. | Python | 31 days ago |
 
 **🤖 What I'm reading today** (top AI stories on Hacker News)
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 2003
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 1152
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) · ▲ 432
-- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) · ▲ 255
-- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) · ▲ 215
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ▲ 2881
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ▲ 1794
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 1201
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) · ▲ 613
+- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) · ▲ 591
 
-<sub>Auto-updated by GitHub Actions · last refresh Dec 27, 2026</sub>
+<sub>Auto-updated by GitHub Actions · last refresh Dec 29, 2026</sub>
 <!--LIVE:END-->
 
 ---
