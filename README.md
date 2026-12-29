@@ -37,12 +37,6 @@ A trip-planning agent built around the engineering that long-running agents need
 
 `Python` `FastAPI` `Gemini` `Redis` `Postgres` `Docker`
 
-### [Cart Win-Back Agent](https://github.com/prakhar28/ai-cart-tracker)
-
-A proof of concept for sports ticketing that turns abandoned carts into personalized offers. Fixed rules decide which carts qualify, the model picks an offer, code enforces the discount limits, and a marketer reviews each offer before anyone is contacted.
-
-`Python` `Gemini` `SQLite`
-
 ### In progress: AI Village
 
 A local-first team of agents with file-based state, Gemini with failover to a local model, a daily spending cap, and human approval before anything is submitted.
@@ -74,7 +68,6 @@ A local-first team of agents with file-based state, Gemini with failover to a lo
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Scheduled pipeline that collects AI and tech news | Dec 29, 2026 |
 | [statusquo](https://github.com/prakhar28/statusquo) | Status agent with permission checks and quoted sources | Dec 28, 2026 |
 | [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Trip-planning agent with queued workers and gated evals | Nov 27, 2026 |
-| [ai-cart-tracker](https://github.com/prakhar28/ai-cart-tracker) | Offer pipeline with guardrails and human review | Aug 21, 2026 |
 
 <sub>Updated automatically on Dec 29, 2026</sub>
 <!--LIVE:END-->

@@ -16,7 +16,6 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 PROJECTS = {
     "statusquo": "Status agent with permission checks and quoted sources",
     "ai-trip-planner": "Trip-planning agent with queued workers and gated evals",
-    "ai-cart-tracker": "Offer pipeline with guardrails and human review",
     "daily-ai-digest": "Scheduled pipeline that collects AI and tech news",
 }
 
