@@ -14,9 +14,9 @@ from pathlib import Path
 USER = os.environ.get("GH_USER", "prakhar28")
 README = Path(__file__).resolve().parent.parent / "README.md"
 PROJECTS = {
-    "statusquo": "Status agent with permission checks and quoted sources",
-    "ai-trip-planner": "Trip-planning agent with queued workers and gated evals",
-    "daily-ai-digest": "Scheduled pipeline that collects AI and tech news",
+    "statusquo": "AI agent that gives engineering leaders a verified project status, cross-checked across meetings, Jira, GitHub and Slack",
+    "ai-trip-planner": "Autonomous planning agent on a scalable worker architecture, with live streaming, cost control and automated evals",
+    "daily-ai-digest": "Autonomous pipeline that scans, classifies and ranks 150 top stories and publishes a curated AI briefing every day",
 }
 
 

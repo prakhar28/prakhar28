@@ -65,9 +65,9 @@ A local-first team of agents with file-based state, Gemini with failover to a lo
 <!--LIVE:START-->
 | Project | What it is | Last updated |
 |---|---|---|
-| [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Scheduled pipeline that collects AI and tech news | Dec 29, 2026 |
-| [statusquo](https://github.com/prakhar28/statusquo) | Status agent with permission checks and quoted sources | Dec 28, 2026 |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Trip-planning agent with queued workers and gated evals | Nov 27, 2026 |
+| [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Autonomous pipeline that scans, classifies and ranks 150 top stories and publishes a curated AI briefing every day | Dec 29, 2026 |
+| [statusquo](https://github.com/prakhar28/statusquo) | AI agent that gives engineering leaders a verified project status, cross-checked across meetings, Jira, GitHub and Slack | Dec 28, 2026 |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Autonomous planning agent on a scalable worker architecture, with live streaming, cost control and automated evals | Nov 27, 2026 |
 
 <sub>Updated automatically on Dec 29, 2026</sub>
 <!--LIVE:END-->
