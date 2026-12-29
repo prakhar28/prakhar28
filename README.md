@@ -1,77 +1,97 @@
 # Prakhar Jain
 
-**Agentic AI Engineer | Forward Deployed Engineer | Software Engineer**
+**Agentic AI Engineer · Forward Deployed Engineer · Senior Full-Stack Engineer**
 
-I build AI agents that people can trust with real work, and I take them from a vague problem to a system in daily use. I have about 7 years of experience shipping production software in healthcare, education and e-commerce.
+New York / New Jersey · Open to remote, on-site, and relocation within the US  
+[LinkedIn](https://www.linkedin.com/in/prakhar28/) · [Email](mailto:prakharjn28@gmail.com)
 
-New York / New Jersey. Open to remote, on-site and relocation within the US. [LinkedIn](https://www.linkedin.com/in/prakhar28/)
+I build production AI agents that teams can trust with real work—combining strict permission boundaries, deterministic guardrails, cost controls, and automated evals. 7+ years shipping full-stack and mobile software across healthcare, education, and e-commerce.
 
-## What I do
+### What I Focus On
 
-- **Agentic AI:** tool-calling agents and multi-step workflows with permission checks, validated outputs, cost limits, and evals that run before a change ships.
-- **Forward deployed engineering:** working directly with users, product and design to find the real problem, connect to the systems they already use, and own the result through launch.
-- **Software engineering:** APIs, queues, workers, data models and CI in Python, TypeScript and Java.
+- **Production Agentic AI:** Tool-calling agents and multi-agent pipelines with row-level access controls, schema-validated outputs, spend caps, and CI-gated eval suites.
+- **Forward Deployed Engineering:** Partnering directly with users, product, and engineering teams to scope ambiguous problems, integrate with live tools (Jira, GitHub, Slack, Gmail), and own delivery through launch.
+- **Full-Stack & Mobile Systems:** End-to-end APIs, queues, workers, Postgres/pgvector data models, and React / React Native apps in Python, TypeScript, and Java.
 
-## Selected projects
+---
 
-### [StatusQuo](https://github.com/prakhar28/statusquo)
+## Flagship Projects
 
-An agent that answers "what's the status?" for engineering teams, with a quoted source for each claim. It cross-checks meeting transcripts, Jira, GitHub and Slack, flags contradictions, and drafts tickets from meetings for a person to approve.
+### 1. [StatusQuo](https://github.com/prakhar28/statusquo) — Permission-Aware Engineering Status & Meeting-to-Ticket Agent
 
-- Access is checked before any evidence is read, and enforced again with Postgres row-level security. In evals, all 17 out-of-access questions were refused with no database queries.
-- Ticket drafting found 48 to 50 of 50 expected tickets across three Gemini runs.
-- Tested against messages written to steer its answers. The code works out the verdict separately and warns when the model disagrees.
+An AI agent that answers *"what's the status?"* for engineering teams with quoted, clickable sources—cross-checking meeting transcripts, Jira, GitHub, Slack, Figma, and calendar to surface untracked blockers, idle tickets, and date drift, and drafting Jira tickets from meetings for human approval.
 
-Results are measured on a synthetic 20-person company with a known answer key.
+- **Defense-in-depth access control:** Pre-retrieval access filtering + Postgres row-level security (`pgvector` `MATERIALIZED` CTE) + Firebase Auth JWT claims. **17/17 out-of-access queries refused with 0 database queries** and **0 leaks across 32,282 released items** in full permission sweeps.
+- **Measured evals & adversarial resistance:** **18/18 status & blocker questions** and **20/20 planted traps** caught on Gemini ($0.59 full eval run); **48–50/50 expected tickets** drafted across 3 Gemini runs. A deterministic verifier computes verdicts independently and caught **6/6 hostile prompt-injection messages** (0/6 obeyed on Gemini).
+- **Live integrations & $0 local mode:** Read-only GitHub sync worker, idempotent Jira Cloud sync & ticket-creation worker, and full local LLM + embedding support via LM Studio with a deterministic rules fallback.
 
-`Python` `LangGraph` `FastAPI` `Gemini` `Postgres` `pgvector` `Docker`
+`Python` `LangGraph` `FastAPI` `Gemini` `PostgreSQL` `pgvector` `Firebase Auth` `Docker` `LM Studio`
 
-### [Trip Agent](https://github.com/prakhar28/ai-trip-planner)
+---
 
-A trip-planning agent built around the engineering that long-running agents need.
+### 2. [AiVillage](https://github.com/prakhar28/AiVillage) — Local-First 5-Agent Job Application System & 16-Bit RPG Mission Control
 
-- Runs go through a Redis queue to workers that scale horizontally, with live progress that replays after a reconnect.
-- Turn, token and time limits on every run, plus token and dollar cost tracking.
-- The itinerary must pass schema and budget checks before the user sees it, and budget totals are calculated in code.
-- An eval suite with a pass-rate gate covers tight budgets, vague requests and prompt injection.
+A local-first multi-agent workflow (`Searcher → Filter → Tailor → Applier → Tracker`) paired with an interactive 16-bit Roman village Mission Control UI (`FastAPI` + walkable HTML5 map) that discovers roles, runs $0 hard-gate and sponsorship checks, tailors resumes, and tracks applications.
 
-`Python` `FastAPI` `Gemini` `Redis` `Postgres` `Docker`
+<p align="center">
+  <a href="https://github.com/prakhar28/AiVillage">
+    <img src="https://github.com/prakhar28/AiVillage/blob/main/ui/assets/village_map.jpg?raw=true" alt="AiVillage 16-bit Roman RPG Mission Control Overworld Map" width="720" />
+  </a>
+</p>
 
-### In progress: AI Village
+- **Crash-safe folder-based state machine:** Every role lives as a self-contained bundle across 8 lifecycle stages (`backlog → filtered → tailored → ready → applied → interview / rejected / archived`) using atomic temp-file writes (`.tmp → fsync → os.replace()`) and atomic `os.rename()` transitions.
+- **Provider failover & hard spend cap:** Provider-agnostic `ModelClient` running Gemini primary (`google-genai`) with automatic failover to local Ollama on Apple Silicon and an enforced **$2.00/day atomic spend ledger** (`usage.jsonl`).
+- **Human-in-the-loop guardrails & evals:** Code-enforced `no_auto_submit: true` (zero auto-submit paths in `engine/`), shortlist-first human gating, 180-day application deduplication ledger, and a **20-case golden Filter eval suite** targeting ≥90% precision and recall.
 
-A local-first team of agents with file-based state, Gemini with failover to a local model, a daily spending cap, and human approval before anything is submitted.
+`Python` `FastAPI` `Gemini` `Ollama` `Playwright` `YAML` `HTML5`
 
-`Python` `FastAPI` `Gemini` `Ollama`
+---
 
-## Selected professional work
+## Additional Projects
 
-**Equip Health**, a healthcare platform serving more than 15,000 patients
+| Project | Highlights | Stack |
+|---|---|---|
+| **[Trip Agent](https://github.com/prakhar28/ai-trip-planner)** | Production-style long-running planning agent: FastAPI → Redis queue → horizontally scaling workers, replayable SSE progress streams, turn/token/USD budgets, code-verified budget math, and CI-gated evals covering tight budgets & prompt injection. | `Python` `FastAPI` `Gemini` `Redis` `Postgres` `Docker` |
+| **[Daily AI Digest](https://github.com/prakhar28/daily-ai-digest)** | Autonomous daily GitHub Actions pipeline that scans, classifies, deduplicates, and ranks the top 150 Hacker News AI/LLM stories into a curated daily briefing. | `Python` `GitHub Actions` |
 
-- Built an AI assistant for therapists that answered clinical questions from internal guidelines and published research. It cited its sources, declined out-of-scope questions, and streamed its answers.
-- Owned development of a pre-session survey flow through launch. Survey completion rose 35%.
-- Owned the high-level and low-level design of Meal Log, which reached about 20,000 photo uploads a week.
+---
 
-## Technical skills
+## Selected Production Experience
 
-| Area | Tools |
+**Equip Health** — *Healthcare platform serving 15,000+ patients*
+- Built a clinician-facing AI assistant answering clinical questions from internal guidelines and published research with inline source citations, out-of-scope refusal, and streamed responses.
+- Owned end-to-end delivery of a pre-session survey flow through launch, increasing survey completion by **35%**.
+- Owned high-level and low-level design for Meal Log, scaling to **~20,000 photo uploads/week**.
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
 |---|---|
-| Agents and LLMs | LangGraph, LangChain, Gemini, Vertex AI, AWS Bedrock, MCP, RAG, tool calling, structured outputs, evals |
-| Backend | Python, FastAPI, TypeScript, Node.js, Java, Spring Boot, GraphQL |
-| Data | Postgres, pgvector, Redis, MongoDB, Kafka |
-| Infrastructure | AWS, Google Cloud, Docker, Terraform, GitHub Actions, CircleCI, Datadog |
+| **Agents & LLMs** | LangGraph, LangChain, Gemini, Vertex AI, AWS Bedrock, Ollama, MCP, RAG, Tool Calling, Structured Outputs, Evals & Guardrails |
+| **Backend** | Python, FastAPI, TypeScript, Node.js, Java, Spring Boot, GraphQL |
+| **Frontend & Mobile** | React, React Native, Next.js, Expo, TypeScript |
+| **Data** | PostgreSQL, pgvector, Redis, MongoDB, Kafka |
+| **Infrastructure** | AWS, Google Cloud, Docker, Terraform, GitHub Actions, CircleCI, Datadog |
 
-## Recent activity
+---
+
+## Recent Activity
 
 <!--LIVE:START-->
 | Project | What it is | Last updated |
 |---|---|---|
 | [daily-ai-digest](https://github.com/prakhar28/daily-ai-digest) | Autonomous pipeline that scans, classifies and ranks 150 top stories and publishes a curated AI briefing every day | Dec 29, 2026 |
-| [statusquo](https://github.com/prakhar28/statusquo) | AI agent that gives engineering leaders a verified project status, cross-checked across meetings, Jira, GitHub and Slack | Dec 28, 2026 |
-| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Autonomous planning agent on a scalable worker architecture, with live streaming, cost control and automated evals | Nov 27, 2026 |
+| [statusquo](https://github.com/prakhar28/statusquo) | Permission-aware AI agent that cross-checks meetings, Jira, GitHub and Slack to report verified status and draft tickets | Dec 28, 2026 |
+| [AiVillage](https://github.com/prakhar28/AiVillage) | Local-first 5-agent job application system with atomic folder state, Gemini-to-Ollama failover, and a 16-bit RPG Mission Control UI | Dec 25, 2026 |
+| [ai-trip-planner](https://github.com/prakhar28/ai-trip-planner) | Autonomous planning agent on a scalable worker architecture with replayable SSE streaming, cost controls and CI-gated evals | Nov 27, 2026 |
 
 <sub>Updated automatically on Dec 29, 2026</sub>
 <!--LIVE:END-->
 
+---
+
 ## Education
 
-M.S. in Computer Science, Seattle University
+**M.S. in Computer Science** — Seattle University
